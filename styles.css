@@ -1,0 +1,58 @@
+.btn-download {
+    position: absolute !important;
+    top: 10px !important;
+    left: 10px !important;
+    z-index: 99999;
+    background-color: #28a745 !important;
+    color: white !important;
+    border: none !important;
+    padding: 8px 15px !important;
+    border-radius: 5px !important;
+    font-family: sans-serif !important;
+    font-size: 14px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3) !important;
+    transition: background-color 0.2s !important;
+}
+.btn-download:hover {
+    background-color: #218838 !important;
+}
+
+.panel-streamable {
+    position: fixed !important;
+    top: 20px !important;
+    right: 20px !important;
+    background: #333 !important;
+    color: white !important;
+    padding: 10px !important;
+    z-index: 1000000 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5) !important;
+    display: none;
+    font-family: sans-serif !important;
+    max-width: 300px !important;
+    word-break: break-all !important;
+}
+
+.btn-download-copy {
+    background: #2196F3 !important;
+    color: white !important;
+    border: none !important;
+    padding: 5px 10px;
+    margin-top: 5px;
+    cursor: pointer;
+    border-radius: 3px !important;
+    width: 100% !important;
+}
+
+.btn-trash {
+    position: absolute !important;
+    top: 0px;
+    right: 0px;
+    background: transparent !important;
+    border: none !important;
+    font-size: 14px !important;
+    cursor: pointer !important;
+    color: #f44336 !important;
+}
